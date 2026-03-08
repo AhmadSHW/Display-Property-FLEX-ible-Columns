@@ -1,0 +1,21 @@
+.row {
+	display: flex;
+	gap: 10px;
+	margin-bottom: 20px;
+}
+[class^="col"] {
+background-color: #2e8b57;
+color: white;	
+text-align: center;
+padding: 20px;
+border-radius: 5px;
+}
+.col {
+	flex: 1;
+}
+.col-2 {
+	flex: 2;
+}
+.col-3 {
+	flex: 3;
+}
